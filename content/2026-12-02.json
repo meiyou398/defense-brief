@@ -1,0 +1,377 @@
+{
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T09:30:00+08:00",
+  "summary": "本期覆盖约12月1日上午至12月2日上午（UTC+8，约24小时）。本期主线：乌克兰遭遇一次少见的日间大规模导弹和无人机袭击。乌空军称，晨间来袭包括36枚巡航导弹和4枚弹道导弹，其中23枚巡航导弹被拦截，未通报击落弹道导弹；泽连斯基称还使用了近100架各型无人机。基辅独立报根据晚间更新写道，基辅至少5人死亡、63人受伤，英国驻基辅大使官邸被弹片击中，切尔卡瑟一座桥梁遇袭，H-16公路在第聂伯河大坝一带中断，该市12人受伤。同一天稍早，乌空军还通报1日夜间俄军发射105架无人机（含86架喷气动力），截至当地时间8时击落或压制76架；地方当局在日间袭击细节完全公布前汇总称，过去一天全境6人死亡、49人受伤（含3名儿童）。五角大楼称知晓中国最近一次在轨武器试验；路透社援引匿名消息称试验于10月在近地轨道进行，未形成危及其他航天器的碎片场。《战争区域》报道，珠海航展筹备中出现可由歼-10C挂载的「鹰击-21E/S」空射弹道导弹。台湾国防部称，截至2日6时侦获共机7架次、共舰8艘及公务船1艘，其中6架次越中线。弗吉尼亚级攻击核潜艇「科罗拉多」号在西澳斯特灵海军基地完成37天维修后于1日离港，美方称这是澳方技术人员首次在澳大利亚对弗吉尼亚级实施日常维护。",
+  "highlights": [
+    {
+      "lead": "日间袭基辅",
+      "text": "乌称晨间4枚弹道、36枚巡航导弹来袭；基辅至少5死63伤，英大使官邸受损。",
+      "item": 1
+    },
+    {
+      "lead": "在轨试验",
+      "text": "五角大楼称知晓中国最近一次太空武器试验；路透社称发生于10月近地轨道。",
+      "item": 7
+    },
+    {
+      "lead": "战斗机挂弹",
+      "text": "珠海航展筹备中出现可由歼-10C挂载的「鹰击-21E/S」空射弹道导弹。",
+      "item": 6
+    },
+    {
+      "lead": "台海数字",
+      "text": "台称2日共机7架次、越中线6架次，共舰8艘及公务船1艘。",
+      "item": 5
+    },
+    {
+      "lead": "澳修核潜艇",
+      "text": "「科罗拉多」号完成37天维修离港，美方称澳技术人员首次在澳维护弗吉尼亚级。",
+      "item": 8
+    },
+    {
+      "lead": "对地投放",
+      "text": "波音MQ-28「幽灵蝠」在波因特穆古投下首枚小直径炸弹。",
+      "item": 11
+    }
+  ],
+  "stats": [
+    {
+      "value": "63",
+      "unit": "人",
+      "label": "基辅日间袭击受伤",
+      "item": 1
+    },
+    {
+      "value": "40",
+      "unit": "枚",
+      "label": "乌称晨间来袭导弹",
+      "item": 1
+    },
+    {
+      "value": "7",
+      "unit": "架次",
+      "label": "台公布2日共机",
+      "item": 5
+    },
+    {
+      "value": "500",
+      "unit": "枚",
+      "label": "远程反舰导弹已交付",
+      "item": 12
+    },
+    {
+      "value": "18",
+      "unit": "亿美元",
+      "label": "海警MH-60R合同",
+      "item": 13
+    }
+  ],
+  "featured": [
+    1,
+    7
+  ],
+  "sections": [
+    {
+      "title": "俄乌 / 欧洲",
+      "items": [
+        {
+          "text": "乌克兰1日遭遇少见的日间大规模导弹和无人机袭击。乌空军称，晨间来袭包括36枚巡航导弹和4枚弹道导弹，其中23枚巡航导弹被拦截，未通报击落弹道导弹；泽连斯基称袭击还动用了近100架各型无人机，「一部分被击落」。基辅独立报根据晚间更新写道，基辅至少5人死亡、63人受伤，奥博隆区一栋住宅楼和一家医院受损，鲍里斯·格林琴科大学一名女实验员在校舍遇袭中死亡；英国首相伯恩哈姆称，英国驻基辅大使官邸被弹片击中，所有馆员均安全。切尔卡瑟亦遭打击，泽连斯基称一座桥梁被作为目标，州长沙布列茨称H-16公路在第聂伯河大坝一带中断，当地称该市12人受伤。同一天稍早，乌空军还通报，1日夜间俄军向乌发射105架无人机，其中包括86架喷气动力无人机以及「格斯贝拉」和「帕罗季亚」诱饵；截至当地时间8时，防空部队击落或压制76架（含57架喷气无人机），16处遭命中，另有6处有残骸落下。地方当局在日间袭击伤亡完全公布前汇总称，过去一天全境6人死亡、49人受伤，伤者中包括3名儿童。上述两套数字对应不同统计窗口，不宜直接相加。",
+          "sourceNote": "The Kyiv Independent",
+          "links": [
+            {
+              "name": "The Kyiv Independent / Ukraine Air Force, Zelensky, Kyiv and local authorities, UK government",
+              "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/"
+            },
+            {
+              "name": "原文",
+              "url": "https://kyivindependent.com/russian-attacks-kill-6-injure-49-across-ukraine-over-past-day/"
+            },
+            {
+              "name": "原文",
+              "url": "https://x.com/ZelenskyyUa/status/2127723866503929991"
+            }
+          ],
+          "tierText": "三档有立场（36枚巡航、4枚弹道、23枚巡航被拦截及未通报击落弹道导弹均为乌空军口径；近100架无人机为泽连斯基说法；基辅5死63伤和切尔卡瑟12伤来自乌方晚间汇总；夜间105架、76架拦截或压制为乌空军战报；过去一天6死49伤是日间袭击完全统计前的地方当局汇总，俄方未逐项证实；大使官邸受损是英国政府对其自身馆舍的说明）",
+          "domain": "missile",
+          "location": {
+            "name": "乌克兰（示意）",
+            "lat": 50.45,
+            "lon": 30.52
+          },
+          "headline": "乌称日间4枚弹道、36枚巡航袭乌，基辅至少5死63伤"
+        },
+        {
+          "text": "《防务新闻》援引路透社1日报道，北约一支旨在从瑞典迅速进入芬兰、沿芬兰与俄罗斯漫长边界实施防御的新部队，正在拉普兰与芬兰军队举行首次联合演练。此次「拉普兰钢铁」演习演练部队在瑞典北部博登集结、越过芬兰边境并展开行动。驻博登的北约多国部队指挥官、瑞典上校赖德贝里称，这是一支高战备部队，目的是在北约体系内越境进入芬兰或挪威以慑止俄罗斯。芬兰演习指挥官、上校基韦拉说，由于芬兰与俄罗斯边界漫长，北约决定在北极地区也要保持陆军高战备。该前线陆地部队于2026年6月在瑞典牵头下开始运作，是北约第九支、也是最新一支前线陆地部队；芬兰境内没有常驻作战部队，仅常设一个多国司令部。赖德贝里称，当前首批反应力量约350名官兵，计划尽快扩至600人，并可能在政治决定后扩至约5000人；他拒绝说明危机中越境需要多快，只称会「足够快」，演习也暴露出大规模车辆机动的困难。",
+          "sourceNote": "Defense News",
+          "links": [
+            {
+              "name": "Defense News / Reuters",
+              "url": "https://www.defensenews.com/global/europe/2026/12/01/natos-new-arctic-force-drills-with-finnish-troops-for-first-time/"
+            }
+          ],
+          "tierText": "二档专业解读（350人、600人和约5000人等编制目标及「足够快」的表述来自演习指挥官对路透社的说明，属官方介绍而非已完成扩编）",
+          "domain": "land",
+          "location": {
+            "name": "瑞典（示意）",
+            "lat": 59.33,
+            "lon": 18.07
+          },
+          "headline": "北约北极新部队在拉普兰与芬兰军队首次联合演练"
+        },
+        {
+          "text": "英国国防部2日宣布，新的「本土联合司令部」在奥尔德肖特启用作战中心，由原「常设联合司令部」更名而来，首次把英国本土防务力量集中到同一指挥架构下。官方称，该司令部指挥超过1.9万名军人和文职人员，具备反无人机、网络、基地防护和监视等能力，负责保卫英国境内的军事基地和防务设施，并协调武装部队参与应对针对关键国家基础设施的破坏、网络和恐怖袭击，以及洪水、山火等民事紧急情况；其定位相当于指挥海外行动的常设联合总部在本土的对应机构。武装部队部长桑德赫-琼斯称，俄罗斯、伊朗和其他对手正在加强对英国的国家支持恐怖活动。官方并称，这与明年将举行的近年来最大规模本土防务演习、以及超过10亿英镑的大流行病安全投入同属加强韧性的安排。",
+          "sourceNote": "UK Ministry of Defence",
+          "links": [
+            {
+              "name": "UK Ministry of Defence",
+              "url": "https://www.gov.uk/government/news/uk-launches-new-military-command-centre-to-boost-homeland-defence"
+            }
+          ],
+          "tierText": "一档事实（1.9万人员、更名和职责范围来自英国国防部公告，属英方官方安排；对手威胁判断是部长表态）",
+          "domain": "air",
+          "location": {
+            "name": "英国（示意）",
+            "lat": 51.51,
+            "lon": -0.13
+          },
+          "headline": "英国启用本土联合司令部，下辖逾1.9万名人员"
+        },
+        {
+          "text": "Breaking Defense 1日报道，中立国瑞士在周日公投中以54.3%的支持率通过改革《战争物资法》。两项关键修订是：瑞士制军用装备今后可出售给36个指定伙伴国，即便这些国家已卷入武装冲突，只要交易符合瑞士中立和安全政策利益；购买瑞士武器的国家也不再需要在每次向第三国转让前都取得伯尔尼同意。报道称，这可能便利未来由第三方向乌克兰转交瑞士制武器，但不会向乌克兰直接提供平台，也不会重开2022年德国拟转交「猎豹」35毫米炮弹、丹麦拟转交「皮兰哈」III步兵战车而遭拒绝的旧案。瑞士政府尚未宣布新规生效时间。",
+          "sourceNote": "Breaking Defense",
+          "links": [
+            {
+              "name": "Breaking Defense",
+              "url": "https://breakingdefense.com/2026/12/military-neutral-switzerland-loosens-arms-export-regime/"
+            }
+          ],
+          "tierText": "二档专业解读（54.3%的公投结果和两项修订是对该国法律改革的专业报道；对乌克兰转交的影响是该刊对条文的解读，新规生效日期尚未公布）",
+          "domain": "land",
+          "location": {
+            "name": "乌克兰（示意）",
+            "lat": 50.45,
+            "lon": 30.52
+          },
+          "headline": "瑞士公投通过放宽军品出口和再转让限制"
+        }
+      ]
+    },
+    {
+      "title": "中国 / 印太 / 台海",
+      "items": [
+        {
+          "text": "台湾国防部称，截至12月2日6时（UTC+8）侦获共机7架次、共舰8艘及公务船1艘，持续在台海周边活动，其中7架次中有6架次逾越海峡中线，进入北部、中部、西南及东部空域；国军运用任务机、舰及岸置导弹系统监控与应处。国防部官方X账号发布了同一组数字。这高于1日通报的共机6架次（4架次越中线）、共舰7艘及公务船1艘。",
+          "sourceNote": "Taiwan Ministry of National Defense",
+          "links": [
+            {
+              "name": "Taiwan Ministry of National Defense / @MoNDefense, Youth Daily",
+              "url": "https://x.com/MoNDefense/status/2127930776901832838"
+            },
+            {
+              "name": "原文",
+              "url": "https://www.ydn.com.tw/"
+            }
+          ],
+          "tierText": "三档有立场（7架次、6架次越中线和8艘军舰等数字为台湾国防部官方口径，中方未在本期对等公布）",
+          "domain": "missile",
+          "location": {
+            "name": "台湾周边（示意）",
+            "lat": 23.7,
+            "lon": 121.0
+          },
+          "headline": "台称2日共机7架次越中线6架次，共舰8艘"
+        },
+        {
+          "text": "《战争区域》1日报道，在2026年中国航展（珠海）筹备中，出现了名为「鹰击-21E/S」的空射弹道导弹，画面显示该弹或模型正被装上歼-10C系列战斗机，并与新出现的歼-10CSE双座型模型一同展示，显示其明确面向歼-10C，并可能用于其他战术飞机。该刊指出，硬性技术数据和设计成熟度目前仍不清楚；「E」后缀在中国导弹命名中通常用于出口型，也常与解放军自用型并存。文章认为，该弹被呈现为鹰击-21系列的缩小衍生型，但与此前轰炸机挂载的鹰击-21/「鹰击-21E」及舰射「鹰击-20」的准确关系仍待官方说明。2025年12月曾有歼-10C挂载疑似空射弹道导弹的图片流传，当时不少观察者以为是更大的鹰击-21E，现在看来更可能是这一较小的E/S型首次现身。",
+          "sourceNote": "The War Zone",
+          "links": [
+            {
+              "name": "The War Zone",
+              "url": "https://www.twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges"
+            }
+          ],
+          "tierText": "二档专业解读（目前主要依据航展筹备画面和以往公开展示，性能参数和是否已列装均未得到官方证实，部分早期图片的识别仍是分析判断）",
+          "domain": "missile",
+          "location": null,
+          "headline": "珠海航展前出现可由歼-10C挂载的鹰击-21E/S"
+        },
+        {
+          "text": "《战争区域》2日报道，五角大楼已就中国最近一次在轨武器试验作出确认式表态。一名国防部官员对该刊表示：「国防部知晓中国最近的太空武器试验。这一事件表明，太空已被广泛视为作战域，也说明中国正在积极发展威胁美国国家安全利益的武器能力。」路透社当天稍早援引匿名消息称，试验于10月在近地轨道进行；其中一人称，相关能力属于可用导弹或实体弹体攻击另一颗卫星的动能武器系统；另有两人称，这次试验未形成会危及其他航天器的碎片场。特朗普当天在白宫被问及此事时说，「我们正在看」，并称「我们在太空试验武器」，「我们现在在太空领先」。该刊提醒，美国军方曾在9月披露自身已在轨道部署武器；未产生碎片的弹体试验，也可能只是在轨发射而未撞击目标。",
+          "sourceNote": "The War Zone",
+          "links": [
+            {
+              "name": "The War Zone / Reuters, Pentagon official",
+              "url": "https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test"
+            }
+          ],
+          "tierText": "二档专业解读（五角大楼只确认「知晓」此次试验，动能弹体、未产生碎片等细节来自路透社匿名消息，中方未在本期公开说明；美国自身在轨武器是美方此前披露）",
+          "domain": "space",
+          "location": null,
+          "headline": "五角大楼称知晓中国最近一次在轨武器试验"
+        },
+        {
+          "text": "美国海军学会新闻和《海军新闻》1日报道，弗吉尼亚级攻击核潜艇「科罗拉多」号（SSN-788）在结束为期37天的计划维修后，于12月1日离开西澳大利亚斯特灵海军基地。美方称，来自澳大利亚潜艇建造商ASC公司的30余名已培训合格的文职技术人员，在此期间首次在澳大利亚对弗吉尼亚级潜艇实施日常维护，并与珍珠港海军造船厂巡回维修队、澳大利亚海军舰艇保障部队以及澳、英潜水员一同完成管路保温检查更换、阀门检修等作业，还验证了迪亚曼蒂纳码头的纯水装置、高压空气压缩机和除湿系统等保障升级。美太平洋舰队潜艇部队司令卡瓦诺少将称，2026年这次维修表明核潜艇维修的作战概念可行，并仍有望在2027年晚些时候把「科罗拉多」号作为首艘纳入「西部潜艇轮换部队」的美军潜艇。该轮换机制计划从2027年起在斯特灵轮换最多4艘美军潜艇和1艘英国潜艇；这是澳英美安全伙伴关系宣布以来第4次在澳进行的计划维修，也是「科罗拉多」号到访该基地。",
+          "sourceNote": "USNI News, Naval News",
+          "links": [
+            {
+              "name": "USNI News, Naval News / U.S. Navy",
+              "url": "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia"
+            },
+            {
+              "name": "原文",
+              "url": "https://www.navalnews.com/naval-news/2026/12/aukus-first-australian-virginia-class-submarine-maintenance/"
+            }
+          ],
+          "tierText": "一档事实（37天工期、12月1日离港、30余名ASC技术人员及「首次在澳实施日常维护」等表述来自美海军及后续专业报道；2027年轮换仍是计划节点）",
+          "domain": "missile",
+          "location": {
+            "name": "澳大利亚（示意）",
+            "lat": -25.3,
+            "lon": 133.8
+          },
+          "headline": "科罗拉多号在澳完成37天维修，澳方首次日常维护"
+        },
+        {
+          "text": "38 North 1日发表李玟映的快评称，金正恩在访华前到访核相关设施的讲话，并不是不再寻求国际承认其核国家地位。文章引用朝方报道称，金正恩一方面说「足够拥有遏制和反制敌人核威胁的力量……我们绝不会寻求任何人的承认和批准」，另一方面又重申「朝鲜作为核武器国家的地位，不会只因外部的言辞坚持而改变」，并要求「尊重」其「宪法地位」，称否定这一地位将被视为公开宣战。评论认为，所谓不寻求承认，是在强调核地位已是既成事实，对美接触的条件并未后退；在全文充斥对美国和「敌人」的明确表述时，使用「任何人」「无论是谁」等更宽泛措辞，也像是在向中国发出提醒。金正恩11月29日在启程访华前还视察了导弹总局武器系统学校。中国外交部发言人毛宁1日在例行记者会上确认，中方已发布金正恩对华进行国事访问的消息并介绍了有关安排，具体访问情况将及时发布。",
+          "sourceNote": "38 North, China MFA",
+          "links": [
+            {
+              "name": "38 North, China MFA",
+              "url": "https://www.38north.org/2026/12/quick-take-kim-jong-un-doubles-down-on-north-koreas-nuclear-status-ahead-of-china-trip/"
+            },
+            {
+              "name": "原文",
+              "url": "https://www.mfa.gov.cn/web/wjdt_674879/fyrbt_674889/202612/t20261201_12070860.shtml"
+            }
+          ],
+          "tierText": "二档专业解读（对金正恩讲话的解读是38 North的分析；访华安排已经中国外交部确认，属官方口径）",
+          "domain": "missile",
+          "location": {
+            "name": "朝鲜（示意）",
+            "lat": 39.04,
+            "lon": 125.76
+          },
+          "headline": "38 North：金正恩访华前重申核地位不会改变"
+        }
+      ]
+    },
+    {
+      "title": "中东 / 导弹 / 核",
+      "items": [
+        {
+          "text": "《战争区域》2日根据Planet Labs卫星图像报道，位于曼德海峡正中的佩里姆岛（又名马云岛）上、跑道南侧混凝土坪上的机库已被摧毁。11月30日拍摄的图像显示，三座机库被毁，残骸散落在原址南北两侧；跑道看来没有受损。该刊对比称，机库在10月10日和12日的图像中仍完好，在10月27日和12月1日的图像中已被毁，准确被毁日期和袭击方式仍不清楚，最可能是沙特主导的联军空袭，但也不能排除特种作战、其他形式打击，或胡塞武装因担心岛屿被夺回而自行摧毁。巴沙报告创始人、英国皇家联合军种研究所副教授穆罕默德·巴沙1日对该刊表示，胡塞武装自9月起控制该岛，岛上兵力不足100人。佩里姆岛西距吉布提约13英里、东距也门不到2英里，处于红海与亚丁湾之间最窄处；胡塞武装今年8月对沙特支持力量发动较大攻势后，9月占领了莫查港、佩里姆岛以及以北约80英里的祖卡尔岛。",
+          "sourceNote": "The War Zone",
+          "links": [
+            {
+              "name": "The War Zone / Planet Labs imagery, Basha Report",
+              "url": "https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated"
+            }
+          ],
+          "tierText": "一档事实（三座机库被毁和跑道未见受损可从卫星图像直接观察；被毁发生于10月12日至27日之间；袭击者和胡塞兵力数字分别是该刊推断和巴沙的介绍，不是已证实的作战公报）",
+          "domain": "space",
+          "location": {
+            "name": "曼德海峡（示意）",
+            "lat": 12.6,
+            "lon": 43.4
+          },
+          "headline": "卫星图像显示曼德海峡佩里姆岛机库已被摧毁"
+        }
+      ]
+    },
+    {
+      "title": "太空 / 无人机 / 国防产业",
+      "items": [
+        {
+          "text": "波音1日宣布，MQ-28「幽灵蝠」协同作战飞机完成首次空对地武器投放：在美国海军加利福尼亚州波因特穆古试验场，对地面目标投下GBU-39/B「小直径炸弹」I型。据《战争区域》报道，飞机自主飞到适合的投放位置，并尽量减少暴露于模拟威胁，随后由地面站的波音操作员授权攻击，MQ-28投弹后自主着陆；试验具体日期未公布。该弹挂在机腹外部挂架上，与去年在澳大利亚伍默拉宣布的AIM-120空对空试验使用同一挂点。波音澳大利亚董事总经理李斯特称，这次演练验证了MQ-28在更广任务集上的潜在作战价值。该机距空对空武器演示不到一年。",
+          "sourceNote": "The War Zone",
+          "links": [
+            {
+              "name": "The War Zone / Boeing",
+              "url": "https://www.twz.com/air/boeings-mq-28-ghost-bat-drops-its-first-air-to-ground-weapon"
+            }
+          ],
+          "tierText": "二档专业解读（首次对地投放和GBU-39）",
+          "domain": "sea",
+          "location": {
+            "name": "澳大利亚（示意）",
+            "lat": -25.3,
+            "lon": 133.8
+          },
+          "headline": "MQ-28「幽灵蝠」完成首次空对地武器投放"
+        },
+        {
+          "text": "《海军新闻》1日报道，美国海军宣布隐身反舰导弹项目已交付第500枚AGM-158C「远程反舰导弹」整弹。今年夏天，F/A-18E/F「超级大黄蜂」、P-8A「海神」和B-2「幽灵」曾在印太演习中发射该弹，澳大利亚皇家空军也在2026年环太平洋演习中实现初始作战能力。该弹由联合防区外空地导弹发展而来，设计用于在200海里以上距离打击移动军舰，战斗部约1000磅。11月30日，美国海军航空系统司令部在SAM.gov发布意向，拟向洛克希德·马丁单独追加合同，推进AGM-158C-1在F-15E/EX的LC1和RC1挂点集成试验，并启动C-3型在2、5、8、LC1和RC1五个挂点的集成，显示F-15EX至少可挂5枚。",
+          "sourceNote": "Naval News",
+          "links": [
+            {
+              "name": "Naval News / U.S. Navy",
+              "url": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/"
+            }
+          ],
+          "tierText": "一档事实（第500枚交付是海军宣布的生产节点；200海里以上射程和约1000磅战斗部是该弹公开性能描述；F-15挂点方案来自11月30日采购意向，尚未等于已经完成集成）",
+          "domain": "missile",
+          "location": {
+            "name": "澳大利亚（示意）",
+            "lat": -25.3,
+            "lon": 133.8
+          },
+          "headline": "美国海军宣布已交付第500枚远程反舰导弹"
+        },
+        {
+          "text": "洛克希德·马丁旗下西科斯基获得约18亿美元合同，为美国海岸警卫队研制并生产25架改装的MH-60R/CG直升机，由海军航空系统司令部1日授予，交付从2030年开始，首飞计划在2028年。资金来自2025年7月通过的「大而美法案」中约246亿美元的海岸警卫队补充拨款。海岸警卫队司令伦迪称，将借助海军和西科斯基现有生产线，以快于传统采购的节奏交付。新机将配备双电动绞车、新型光电红外传感器、先进海用雷达和高强度探照灯，以及类似海军MH-60R的玻璃座舱。西科斯基副总裁本顿称，试验机已在制造，当前重点是在两年内集成海岸警卫队任务包；他还认为25架还不足以覆盖全部任务，后续可能还有更多需求。该合同还涵盖系统集成、项目管理和直至2032年9月的长期保障规划。",
+          "sourceNote": "Breaking Defense, Naval News",
+          "links": [
+            {
+              "name": "Breaking Defense, Naval News / U.S. Coast Guard, NAVAIR",
+              "url": "https://breakingdefense.com/2026/12/sikorsky-nabs-1-8-billion-contract-for-new-coast-guard-mh-60r-helicopters/"
+            },
+            {
+              "name": "原文",
+              "url": "https://www.navalnews.com/naval-news/2026/12/sikorsky-wins-1-8b-contract-for-25-us-coast-guard-mh-60r-cg/"
+            }
+          ],
+          "tierText": "一档事实（18亿美元、25架、2030年开始交付和2028年首飞来自海岸警卫队与合同公告；后续是否加订是承包商判断，不是已签约数量）",
+          "domain": "sea",
+          "location": null,
+          "headline": "西科斯基获18亿美元合同，为海警造25架MH-60R"
+        },
+        {
+          "text": "《防务新闻》1日报道，美国国防部监察长指出，陆军M1147「先进多用途」120毫米坦克炮弹的生产严重落后。该弹用于M1「艾布拉姆斯」的120毫米炮，旨在取代已停产的四种老弹，并配有可编程引信，用于远程打击反坦克导弹小组和破坏双层钢筋混凝土墙。监察长称，截至2026年7月28日，承包商计划交付11947发，实际只交付180发，完成率约1.5%；报告还有一节题为「可编程引信未达到可靠性要求」，并提到部分炮弹底火泄漏。2015年，陆军向后来并入诺斯罗普·格鲁曼的阿连特技术系统授予1600万美元低速初始生产合同，2025年批准全速生产，2026年又向诺斯罗普授予五年期追加合同，订单扩大至21947发。首批原定2021年交付，实际2024年才开始到货。监察长对陆军在交付极少的情况下仍向同一家公司追加合同提出疑问，并建议评估关键弹药是否应保持单一供应商，以及是否应追回因延误和履约不佳产生的费用。",
+          "sourceNote": "Defense News",
+          "links": [
+            {
+              "name": "Defense News / DoD Inspector General, Northrop Grumman statement",
+              "url": "https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/"
+            }
+          ],
+          "tierText": "一档事实（180发、11947发计划交付和约1.5%的完成率来自监察长报告截至7月28日的统计；引信可靠性和单一供应商问题是监察长的结论，承包商称仍致力于该项目）",
+          "domain": "missile",
+          "location": null,
+          "headline": "监察长称陆军新型120毫米炮弹只交了计划的1.5%"
+        }
+      ]
+    }
+  ],
+  "invest": [
+    "五角大楼「知晓」中国在轨武器试验，加上美国9月已公开承认拥有在轨空间控制武器，说明反太空、在轨接近和空间态势感知不再只是预案讨论；对卫星平台、在轨服务和抗毁设计而言，关键仍是可验证的在轨能力和是否产生碎片，而不是单次匿名转述。",
+    "可由歼-10C挂载的「鹰击-21E/S」若属实，意味着空射弹道导弹正在从轰炸机专用走向战斗机可挂的较小弹种，与俄罗斯「匕首」、以色列战斗机载弹以及美国正在推进的空射弹道导弹方向一致；在官方参数公布前，不宜把航展模型直接写成列装规模。",
+    "MQ-28在AIM-120之后不到一年又投下小直径炸弹，走的是外挂、操作员授权的协同作战飞机路线，与前一天美国空军公布的YFQ-42A从弹舱发射AIM-120形成对照：一种先验证对地和开放挂点，一种先验证内弹舱和隐身路径，后续仍要看单价、任务系统和地面保障。",
+    "第500枚「远程反舰导弹」落地，叠加F-15E/EX五挂点集成意向，说明隐身反舰巡航导弹正在从少数载机走向更宽的投射体系；高烈度冲突中的消耗速度，仍可能快于现有产能爬坡。",
+    "「科罗拉多」号的37天维修把AUKUS第一支柱从码头访问推进到澳方人员在本土对弗吉尼亚级做日常维护，并服务于2027年西部潜艇轮换；真正的产业指标是斯特灵码头保障设施能否稳定运行，以及超过230名已赴珍珠港受训的ASC人员能否转化为可持续的本土维修能力。",
+    "西科斯基18亿美元、25架MH-60R/CG合同把海岸警卫队旋翼更新绑在海军现有生产线上，2028年首飞、2030年交付的节奏相对明确；承包商已暗示25架不够，后续批量、任务包集成和与MH-65退役节奏的衔接更值得跟踪。",
+    "英国2日发放主权人工智能研发采购计划的首批合同，阿朗迪特获得310万英镑，用于在已列装的「钴」任务编排平台上模块化更换模型，双字公司获得200万英镑以降低开源权重模型的推理成本；这与当天启用、下辖逾1.9万人的本土联合司令部一起，显示英国在把资金同时投向指挥架构和国产人工智能工具。",
+    "莱茵金属公布的MEC 80概念舰长80米、32个垂发单元，计划与64单元的GMF 140护卫舰组成128单元的有人/无人编组；阿丽亚娜集团则在推销射程超过1000公里、可从舰艇、无人艇和陆基发射车使用的B-Strike 1000反舰弹道导弹。两者目前都还是方案和预研，不能当成已签约产能。",
+    "陆军M1147炮弹计划交付近1.2万发、实际只交180发，还在同一家供应商下把订单扩到约2.2万发，说明弹药扩产的瓶颈不一定在「有没有下订单」，而在引信可靠性、单一来源和验收合格率；这与欧洲和美国已经暴露的155毫米炮弹紧张是同一类工业问题。",
+    "瑞士放宽军品再出口，可能逐步打开「猎豹」炮弹等瑞士制弹药经第三国转运的政治空间，但新规尚未生效，也不会追溯旧案，短期对乌克兰供弹的实质影响仍取决于伯尔尼何时实施、以及指定伙伴国是否真的启动转让。",
+    "The Pentagon’s acknowledgment that it is “aware” of a Chinese on-orbit weapon test, together with the U.S. disclosure in September that it already has on-orbit space-control weapons, underlines that counterspace, proximity operations and space situational awareness are no longer only planning topics. For satellite platforms, on-orbit servicing and hardened designs, what matters is verifiable on-orbit capability and whether debris is created, not a single anonymously sourced account.",
+    "If the fighter-carried YJ-21E/S is what the airshow images suggest, air-launched ballistic missiles are moving from bomber-only weapons toward smaller rounds that tactical jets can carry, in line with Russia’s Kinzhal, Israeli fighter-borne weapons and the U.S. effort to field its own ALBM. Until official figures are published, an airshow model should not be read as a production run.",
+    "The MQ-28’s Small Diameter Bomb drop, less than a year after its AIM-120 shot, follows an external-store, operator-authorized collaborative combat aircraft path, in contrast to the YFQ-42A’s internal-bay AIM-120 shot announced a day earlier. One design is proving air-to-ground use and open pylons first; the other is proving a bay and a lower-signature path. Unit price, mission systems and ground support remain the figures to watch.",
+    "Delivery of the 500th LRASM, plus the plan to integrate five stations on the F-15E/EX, shows the stealthy anti-ship cruise missile moving from a small set of launch aircraft toward a wider force. Stocks can still be burned faster in a high-intensity fight than production can climb.",
+    "The 37-day Colorado availability moves AUKUS Pillar I from port visits to routine Virginia-class maintenance by Australian personnel at home, in support of the 2027 Submarine Rotational Force-West. The industrial tests are whether the support plant at Stirling can run reliably, and whether the more than 230 ASC staff already trained at Pearl Harbor can be turned into a lasting local maintenance bench.",
+    "Sikorsky’s $1.8 billion contract for 25 MH-60R/CG helicopters ties the Coast Guard’s rotorcraft recapitalization to an existing Navy production line, with a comparatively clear path to a first flight in 2028 and deliveries from 2030. The contractor has already said 25 aircraft will not cover every mission; later lot size, mission-package integration and the retirement pace of the MH-65 are the follow-on questions.",
+    "Britain on Dec 2 issued the first contracts from its Sovereign AI research-and-development procurement programme, including £3.1 million for Arondite to make models swappable on the already fielded Cobalt mission-orchestration platform and £2 million for Doubleword to cut the cost of running open-weight models, alongside the new Homeland Joint Command of more than 19,000 personnel. The two moves show money going into both the command structure and domestic AI tools.",
+    "Rheinmetall’s MEC 80 concept, an 80-meter ship with 32 vertical-launch cells, is meant to pair with the 64-cell GMF 140 frigate in a 128-cell manned-and-unmanned group. ArianeGroup is marketing the B-Strike 1000 anti-ship ballistic missile, with a range of more than 1,000 kilometers, for use from warships, uncrewed surface vessels and land launchers. Both remain concepts or pre-development efforts, not contracted production.",
+    "The M1147 program’s delivery of only 180 of nearly 12,000 scheduled rounds, even as the order was raised to about 22,000 with the same contractor, shows that the binding constraint in ammunition expansion is not always the absence of orders, but fuze reliability, single-source production and acceptance rates — the same industrial problem already visible in 155mm artillery shells in Europe and the United States.",
+    "Switzerland’s looser re-export rules may in time open political space for third-country transfers of Swiss-made munitions such as Gepard ammunition, but the new rules are not yet in force and will not reopen earlier refusals. The near-term effect on supplies to Ukraine still depends on when Bern implements the change and whether designated partners actually start transfers."
+  ]
+}
