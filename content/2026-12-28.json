@@ -1,0 +1,382 @@
+{
+  "date": "2026-12-28",
+  "publishedAt": "2026-12-28T09:30:00+08:00",
+  "summary": "本期覆盖约2026年12月27日至12月28日上午（UTC+8，含12月26日晚间重要动态）。本期主线：乌克兰总统泽连斯基27日证实，乌军首次完全使用国产导弹（包括「萨普桑」及Fire Point FP-7弹道导弹）打击俄罗斯境内目标，击中布良斯克州生产「伊斯坎德尔」与「匕首」部件的「电元件」军用电子工厂；当晚开源消息亦称乌军导弹夜袭俄斯摩棱斯克航空厂引发大火。乌国防部通报过去一周俄军发射逾1750架攻击无人机与87枚导弹，基辅27日遇袭致1死。印太方面，台湾「海鲲」号潜艇完成首次深潜海试；日本内阁批准2027财年13.39万亿日元创纪录防卫预算草案（同比大增48.2%）；《华尔街日报》引述日本数据指2021至2026年中国海军穿越日本周边水道达605次；台海过去24小时侦获共舰6艘次、无共机，澎湖岸际发现疑似大陆制水下无人载具。中东方面，以军与真主党双双证实真主党总参谋长比拉勒·阿布·伊萨在贝鲁特周边空袭中身亡；UKMTO连发海事警告记录两艘油轮在波斯湾及霍尔木兹海峡遇袭。太空产业方面，Rocket Lab完成2026年第26次「电子」火箭发射刷新年度纪录；西半球方面，美海军远征移动基地舰现身古巴近海引发紧张。",
+  "highlights": [
+    {
+      "lead": "国产导弹首击",
+      "text": "乌军首次全用国产导弹打击俄本土，击中布良斯克「伊斯坎德尔」部件厂。",
+      "item": 1
+    },
+    {
+      "lead": "日防卫预算暴增",
+      "text": "日本批准2027财年13.39万亿日元防卫预算草案，同比大增48.2%。",
+      "item": 8
+    },
+    {
+      "lead": "真主党高官身亡",
+      "text": "以军空袭贝鲁特周边击毙真主党总参谋长比拉勒·阿布·伊萨。",
+      "item": 9
+    },
+    {
+      "lead": "海鲲号首次深潜",
+      "text": "台湾首艘自造潜艇「海鲲」号完成首次深水潜航海试。",
+      "item": 5
+    },
+    {
+      "lead": "波斯湾两油轮遇袭",
+      "text": "UKMTO连发警告，韩国与利比里亚籍两艘油轮在波斯湾及霍尔木兹遇袭。",
+      "item": 10
+    },
+    {
+      "lead": "电子火箭破纪录",
+      "text": "「电子」号完成2026年第26次发射，送入保密客户对地成像卫星。",
+      "item": 11
+    }
+  ],
+  "stats": [
+    {
+      "value": "13.39",
+      "unit": "万亿日元",
+      "label": "日本2027财年防卫预算",
+      "item": 8
+    },
+    {
+      "value": "1,750",
+      "unit": "架+",
+      "label": "俄军一周发射攻击无人机",
+      "item": 2
+    },
+    {
+      "value": "605",
+      "unit": "次",
+      "label": "2021-26共舰穿日本周边",
+      "item": 7
+    },
+    {
+      "value": "26",
+      "unit": "次",
+      "label": "电子火箭年度发射",
+      "item": 11
+    },
+    {
+      "value": "6",
+      "unit": "艘次",
+      "label": "24小时台海周边共舰",
+      "item": 6
+    }
+  ],
+  "featured": [
+    1,
+    8
+  ],
+  "sections": [
+    {
+      "title": "俄乌 / 欧洲",
+      "items": [
+        {
+          "text": "乌克兰总统泽连斯基27日证实，乌军首次完全使用国产导弹打击俄罗斯境内目标，击中布良斯克州卡拉切夫的「电元件」（Elektrodetal）军用电子工厂；乌国防部和总参谋部称该厂生产俄军「伊斯坎德尔」和「匕首」导弹关键部件，行动动用了国产「萨普桑」（Sapsan）战术弹道导弹，乌企Fire Point亦证实投入了FP-7弹道导弹，俄地方当局证实设施受损。",
+          "sourceNote": "Reuters；乌克兰国防部 @DefenceU；乌总参谋部 @GeneralStaffUA；RBC-Ukraine",
+          "links": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/ukraine-strikes-russia-using-only-domestic-missiles-first-time-zelenskiy-says-2026-12-27/"
+            },
+            {
+              "name": "乌克兰国防部 @DefenceU",
+              "url": "https://x.com/DefenceU/status/2137208783050797422"
+            },
+            {
+              "name": "乌总参谋部 @GeneralStaffUA",
+              "url": "https://x.com/GeneralStaffUA/status/2137170859655651757"
+            },
+            {
+              "name": "RBC-Ukraine",
+              "url": "https://newsukraine.rbc.ua/news/ukraine-s-fire-point-confirms-strike-on-plant-1798376247.html"
+            }
+          ],
+          "tierText": "一档事实（官方发布与路透社核实）",
+          "domain": "missile",
+          "location": {
+            "name": "乌克兰（示意）",
+            "lat": 50.45,
+            "lon": 30.52
+          },
+          "headline": "乌军首次全用国产导弹打击俄本土「伊斯坎德尔」部件厂"
+        },
+        {
+          "text": "乌克兰国防部27日通报，过去一周（12月20日至26日）尽管存在48小时静默期，俄军仍向乌克兰发射超过1750架攻击无人机、近1000枚制导航空炸弹及87枚各类导弹，其中约半数为弹道导弹。另据路透社27日报道，俄军当天对基辅发动的无人机袭击造成1人死亡，乌克兰其他地区另有4人遇难。",
+          "sourceNote": "乌克兰国防部 @DefenceU；Reuters",
+          "links": [
+            {
+              "name": "乌克兰国防部 @DefenceU",
+              "url": "https://x.com/DefenceU/status/2137154805470474476"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/russian-drone-strikes-ukrainian-capital-kyiv-kill-one-injure-six-mayor-says-2026-12-27/"
+            }
+          ],
+          "tierText": "一档事实（官方周度统计与路透社报道）",
+          "domain": "missile",
+          "location": {
+            "name": "乌克兰（示意）",
+            "lat": 50.45,
+            "lon": 30.52
+          },
+          "headline": "俄军一周发射逾1750架无人机及87枚导弹，基辅遇袭致死"
+        },
+        {
+          "text": "27日晚间，开源情报与乌克兰媒体称乌军对俄罗斯斯摩棱斯克航空厂（Smolensk Aviation Plant）发动巡航导弹打击，当地目击者报告多次爆炸及厂区周边起火。该厂负责军机维修并生产Kh-59与Kh-101巡航导弹部件，截至发稿俄乌双方官方尚未就此次打击发布正式确认。",
+          "sourceNote": "Kyiv Independent；@Osinttechnical",
+          "links": [
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/"
+            },
+            {
+              "name": "@Osinttechnical",
+              "url": "https://x.com/Osinttechnical/status/2137298826570395892"
+            }
+          ],
+          "tierText": "四档仅线索（开源视频与乌媒报道，待官方或影像核实）",
+          "domain": "missile",
+          "location": {
+            "name": "乌克兰（示意）",
+            "lat": 50.45,
+            "lon": 30.52
+          },
+          "headline": "据报乌军导弹夜袭俄斯摩棱斯克航空厂引发大火"
+        },
+        {
+          "text": "战争研究所（ISW）27日发布分析认为，现有证据显示12月23日俄罗斯巡航导弹侵犯芬兰领空极不可能是无意之举。ISW指出，结合近几天俄方再次侵犯芬兰与波兰领空的事件，表明莫斯科在北约东翼正接受更高的升级风险。",
+          "sourceNote": "ISW @TheStudyofWar",
+          "links": [
+            {
+              "name": "ISW @TheStudyofWar",
+              "url": "https://x.com/TheStudyofWar/status/2137186751533945273"
+            }
+          ],
+          "tierText": "二档专业解读（智库态势评估）",
+          "domain": "missile",
+          "location": {
+            "name": "俄罗斯（示意）",
+            "lat": 55.76,
+            "lon": 37.62
+          },
+          "headline": "ISW：俄巡航导弹侵犯芬兰领空极不可能属无意"
+        }
+      ]
+    },
+    {
+      "title": "中国 / 印太 / 台海",
+      "items": [
+        {
+          "text": "《海军新闻》（Naval News）27日报道，台湾国际造船公司（台船）证实，台湾首艘自造潜艇「海鲲」号（SS-711）在完成浅水潜航阶段测试后，已于12月24日开展首次深水潜航海试。该艇原定2025年11月底交付，目前仍未移交台海军，按合同台船每逾期一天面临新台币19万元（约6000美元）罚款。",
+          "sourceNote": "Naval News",
+          "links": [
+            {
+              "name": "Naval News",
+              "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/"
+            }
+          ],
+          "tierText": "一档事实（引述台船官方新闻稿）",
+          "domain": "sea",
+          "location": {
+            "name": "台湾周边（示意）",
+            "lat": 23.7,
+            "lon": 121.0
+          },
+          "headline": "台湾「海鲲」号潜艇完成首次深水潜航海试"
+        },
+        {
+          "text": "台湾国防部28日通报，截至28日6时（UTC+8）的24小时内，在台海周边侦获解放军军舰6艘次，未侦获解放军军机。另据台湾《青年日报》27日报道，台湾海巡署当天清晨在澎湖渔翁岛岸际发现一具橘色流线型不明水下无人载具，机身印有简体字样，已通报国安单位查验。",
+          "sourceNote": "台湾国防部 @MoNDefense；台湾《青年日报》",
+          "links": [
+            {
+              "name": "台湾国防部 @MoNDefense",
+              "url": "https://x.com/MoNDefense/status/2137352846097936863"
+            },
+            {
+              "name": "台湾《青年日报》",
+              "url": "https://www.ydn.com.tw/"
+            }
+          ],
+          "tierText": "一档事实（台国防部官方动态与台军媒转述海巡署通报）",
+          "domain": "sea",
+          "location": {
+            "name": "台湾周边（示意）",
+            "lat": 23.7,
+            "lon": 121.0
+          },
+          "headline": "台海侦获共舰6艘次无共机，澎湖现疑似大陆制UUV"
+        },
+        {
+          "text": "《华尔街日报》27日分析日本政府十余年追踪数据指出，2021年至2026年间中国海军舰艇穿越日本周边水道、突破第一岛链进入西太平洋共605次，频次逐年攀升。报道指出，解放军海军在巩固近海存在后正将防御纵深向西太平洋外推，意图制约美军在西太前沿的兵力投送能力。",
+          "sourceNote": "The Wall Street Journal；台湾《青年日报》",
+          "links": [
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/world/asia/see-how-chinas-navy-is-advancing-in-the-pacific-30807f7d"
+            },
+            {
+              "name": "台湾《青年日报》",
+              "url": "https://www.ydn.com.tw/"
+            }
+          ],
+          "tierText": "二档专业解读（基于日本官方追踪数据的主流媒体分析）",
+          "domain": "sea",
+          "location": {
+            "name": "日本（示意）",
+            "lat": 35.68,
+            "lon": 139.69
+          },
+          "headline": "WSJ：2021-2026年中国海军穿越日本周边水道605次"
+        },
+        {
+          "text": "日本内阁批准2027财年预算草案，其中防卫预算较上财年大增48.2%至约13.39万亿日元（约828亿美元），连续第15年创历史新高。新增资金重点投向防务制造产能扩建、防空导弹订单、无人机以及低成本巡航导弹与高超音速导弹项目，以落实新版安保文件。",
+          "sourceNote": "Nippon.com",
+          "links": [
+            {
+              "name": "Nippon.com / Jiji Press",
+              "url": "https://www.nippon.com/en/articles/-/59530"
+            },
+            {
+              "name": "The Mainichi",
+              "url": "https://mainichi.jp/english/articles/20261225/p2g/00m/0na/022000c"
+            },
+            {
+              "name": "@Osinttechnical",
+              "url": "https://x.com/Osinttechnical/status/2137254942314569821"
+            }
+          ],
+          "tierText": "一档事实（日本内阁正式预算草案）",
+          "domain": "missile",
+          "location": {
+            "name": "日本（示意）",
+            "lat": 35.68,
+            "lon": 139.69
+          },
+          "headline": "日本内阁批准13.39万亿日元2027财年防卫预算草案"
+        }
+      ]
+    },
+    {
+      "title": "中东 / 导弹 / 核",
+      "items": [
+        {
+          "text": "以色列国防军27日证实，前一日在黎巴嫩山地区（贝鲁特周边）实施的空袭中击毙真主党总参谋长比拉勒·阿布·伊萨（Bilal Abu Issa），真主党方面随后亦予证实，这是今年6月以来以军首次打击贝鲁特周边目标。同日，以军称拆除了黎巴嫩贝卡谷地詹塔（Janta）一处真主党导弹与战略武器生产设施。",
+          "sourceNote": "以色列国防军 @IDF；@IDF；The Times of Israel",
+          "links": [
+            {
+              "name": "以色列国防军 @IDF",
+              "url": "https://x.com/IDF/status/2137087146901078427"
+            },
+            {
+              "name": "@IDF",
+              "url": "https://x.com/IDF/status/2137165722128200044"
+            },
+            {
+              "name": "The Times of Israel",
+              "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
+            }
+          ],
+          "tierText": "一档事实（以军通报且真主党证实；交战方表述仍带三档立场）",
+          "domain": "missile",
+          "location": {
+            "name": "以色列（示意）",
+            "lat": 32.08,
+            "lon": 34.78
+          },
+          "headline": "以军击毙真主党总参谋长并摧毁贝卡谷地导弹设施"
+        },
+        {
+          "text": "英国海上贸易行动办公室（UKMTO）27日连续发布271-26、272-26和273-26号海事警告及JMIC第126号通告，其中271-26号记录一艘韩国籍VLCC油轮26日晚在沙特朱拜勒东北69海里处机舱遇袭起火，272-26号记录一艘利比里亚籍阿芙拉型油轮25日晚进入霍尔木兹海峡时遭投射物击中，两船船员均安全。另据也门分析人士通报，沙特主导联军27日空袭拉赫季省与塔伊兹省胡塞阵地与补给，也门政府军与胡塞武装在拉赫季北部交火。",
+          "sourceNote": "UKMTO @UK_MTO；@UK_MTO；@UK_MTO；@BashaReport",
+          "links": [
+            {
+              "name": "UKMTO @UK_MTO",
+              "url": "https://x.com/UK_MTO/status/2137092204967391463"
+            },
+            {
+              "name": "@UK_MTO",
+              "url": "https://x.com/UK_MTO/status/2137099235183243377"
+            },
+            {
+              "name": "@UK_MTO",
+              "url": "https://x.com/UK_MTO/status/2137300044411723777"
+            },
+            {
+              "name": "@BashaReport",
+              "url": "https://x.com/BashaReport/status/2136978895681224864"
+            }
+          ],
+          "tierText": "一档事实（UKMTO官方警告；也门战况属二档专业分析）",
+          "domain": "sea",
+          "location": {
+            "name": "英国（示意）",
+            "lat": 51.51,
+            "lon": -0.13
+          },
+          "headline": "UKMTO连发警告：两油轮在波斯湾与霍尔木兹海峡遇袭"
+        }
+      ]
+    },
+    {
+      "title": "太空 / 无人机 / 国防产业",
+      "items": [
+        {
+          "text": "《太空新闻》（SpaceNews）与Rocket Lab 27日报道，「电子」号（Electron）小型火箭当天执行「The Fast And The Curious」任务，成功将一颗保密客户的对地成像卫星送入470公里近地轨道。这是「电子」号2026年第26次发射，刷新年度发射纪录，也是该火箭累计第105次发射。",
+          "sourceNote": "Rocket Lab @RocketLab；SpaceNews",
+          "links": [
+            {
+              "name": "Rocket Lab @RocketLab",
+              "url": "https://x.com/RocketLab/status/2137203489872994586"
+            },
+            {
+              "name": "SpaceNews",
+              "url": "https://spacenews.com/rocket-lab-wraps-up-2026-with-electron-launch-for-confidential-customer/"
+            }
+          ],
+          "tierText": "一档事实（发射商官方确认与航天媒体报道）",
+          "domain": "space",
+          "location": null,
+          "headline": "Rocket Lab完成2026年第26次「电子」发射创新纪录"
+        }
+      ]
+    },
+    {
+      "title": "其他",
+      "items": [
+        {
+          "text": "路透社经《防务新闻》（Defense News）报道，美国海军远征移动基地舰「赫歇尔·伍迪·威廉姆斯」号（USS Hershel \"Woody\" Williams）圣诞期间被邮轮乘客拍到出现在距离古巴科瓦鲁比亚斯海滩约12公里海域，正值美军近期在加勒比海及关塔那摩周边密集演训、美古军事紧张升温之际。另据开源账号引述，美国总统特朗普27日对福克斯新闻称对古巴无人机和导弹武库感到不满。",
+          "sourceNote": "Defense News",
+          "links": [
+            {
+              "name": "Defense News / Reuters",
+              "url": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/"
+            },
+            {
+              "name": "@Osinttechnical",
+              "url": "https://x.com/Osinttechnical/status/2137288467147096366"
+            }
+          ],
+          "tierText": "一档事实（路透社核实影像与AIS轨迹）",
+          "domain": "missile",
+          "location": null,
+          "headline": "美海军远征移动基地舰现身古巴近海，紧张升温"
+        }
+      ]
+    }
+  ],
+  "invest": [
+    "商业航天发射与对地观测（RKLB）：Rocket Lab「电子」号以26次年度发射创纪录收官2026年，且保密客户对地成像任务密集，验证小型专用发射与ISR商业卫星需求的持续兑现，直接利好RKLB及商业遥感产业链。",
+    "Commercial space launch & Earth observation (RKLB): Rocket Lab closing 2026 with a record 26 Electron launches—including repeated confidential Earth-imaging missions—validates durable demand for dedicated small-launch and commercial ISR satellites, directly relevant to RKLB and imaging peers.",
+    "日本防卫预算跃升与印太军工链：日本2027财年防卫预算草案暴增48.2%至13.39万亿日元，明确流向制造产能、防空导弹、无人机及低成本巡航/高超音速导弹，利好日本本土防务龙头（三菱重工、川崎重工、IHI）及对日出口防空/弹药系统的美系军工承包商。",
+    "Japan defense budget surge & Indo-Pacific supply chain: Japan’s 48.2% jump in draft FY2027 defense spending to 13.39 trillion yen—targeting manufacturing capacity, air defense, drones, and low-cost strike missiles—creates multi-year tailwinds for Japanese defense primes and U.S. air-defense/munitions suppliers.",
+    "波斯湾油轮遇袭与航运/能源风险溢价：UKMTO连续记录霍尔木兹海峡及波斯湾油轮遇袭，叠加也门联军空袭重启，可能推高波斯湾航线战争险保费与VLCC/阿芙拉型油轮运价波动，需跟踪霍尔木兹通行是否进一步受阻。",
+    "Persian Gulf tanker strikes & energy/shipping risk premium: Consecutive UKMTO warnings of tanker strikes in the Persian Gulf and Strait of Hormuz, alongside renewed coalition strikes in Yemen, support elevated war-risk insurance premiums and tanker rate volatility.",
+    "乌克兰国产远程弹道导弹量产信号：乌军首次完全依靠国产「萨普桑」与FP-7弹道导弹打击俄纵深军工电子厂，显示低成本远程精确打击产能正在欧洲战区快速扩散，同时倒逼各国加速反导与防空拦截弹补库。",
+    "Ukrainian domestic ballistic missile production: Ukraine’s first all-domestic long-range missile strike (Sapsan and FP-7) on a Russian missile-electronics plant underscores rapid proliferation of indigenous deep-strike munitions and reinforces sustained demand for air- and missile-defense interceptors."
+  ]
+}
