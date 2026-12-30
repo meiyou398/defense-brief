@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T09:30:00+08:00",
+  "summary": "本期覆盖约2026年12月28日上午至12月30日上午（UTC+8，约48小时，接续12月28日简报）。本期主线：美军28日凌晨（美东时间）对古巴发动空袭，南部司令部指挥4架F-35A向哈瓦那海军造船厂投掷小直径炸弹，美方称目标是古巴的无人机与导弹能力；古巴随后宣布中止与美国的外交关系。俄乌方面，乌国防部28日确认乌军当夜打击俄斯摩棱斯克航空厂（上期为待确认线索）；乌空军称俄军29日夜间发射169架攻击无人机，其中129架为喷气动力型，30日凌晨基辅再遭弹道导弹袭击、至少3人受伤。印太方面，五角大楼29日发布2026年《中国军事与安全发展报告》，称中国核弹头库存2025年小幅增长但仍在600枚区间，并指中国已开工建造可能采用核动力的第四艘航母；日本统合幕僚监部通报28日3艘解放军军舰与1艘海警船经宫古海峡西北进，1架疑似中国无人机穿越与那国岛与台湾之间空域；台海29日、30日分别侦获共机7架次、5架次。中东方面，美军中央司令部称28日摧毁一艘疑似在霍尔木兹海峡布雷的伊朗无人艇，UKMTO同期连发多份油轮遇袭警告。产业方面，国防创新小组（DIU）悬赏最高30万美元征集拦截喷气动力无人机的拦截弹，Anduril「Fury」协同作战飞机被拍到翼下挂载非AIM-120的不明武器，乌克兰国防部称「勇敢者1号」市集订单突破100万笔，美国国防部战略资本办公室向Forge Nano作出2.5亿美元附条件贷款承诺。",
+  "highlights": [
+    {
+      "lead": "美军空袭古巴",
+      "text": "4架F-35A空袭哈瓦那海军造船厂，古巴随后中止与美国外交关系。",
+      "item": 14
+    },
+    {
+      "lead": "中国军力报告",
+      "text": "五角大楼称中国核弹头仍在600枚区间，中远程弹道导弹增至2000枚。",
+      "item": 4
+    },
+    {
+      "lead": "斯摩棱斯克",
+      "text": "乌国防部确认乌军28日当夜打击俄斯摩棱斯克航空厂。",
+      "item": 1
+    },
+    {
+      "lead": "霍尔木兹布雷",
+      "text": "美军摧毁疑似在霍尔木兹海峡布雷的伊朗无人艇，多艘油轮遇袭。",
+      "item": 9
+    },
+    {
+      "lead": "宫古海峡过航",
+      "text": "3艘解放军军舰与1艘海警船经宫古海峡西北进，疑似中国无人机过与那国。",
+      "item": 5
+    },
+    {
+      "lead": "拦截弹悬赏",
+      "text": "DIU悬赏最高30万美元征集拦截喷气动力无人机的拦截弹。",
+      "item": 10
+    }
+  ],
+  "stats": [
+    {
+      "value": "600",
+      "unit": "枚区间",
+      "label": "中国核弹头库存2025年",
+      "item": 4
+    },
+    {
+      "value": "2,000",
+      "unit": "枚",
+      "label": "中国中程与中远程弹道导弹",
+      "item": 4
+    },
+    {
+      "value": "129",
+      "unit": "架",
+      "label": "俄一夜喷气动力无人机",
+      "item": 2
+    },
+    {
+      "value": "1,025,626",
+      "unit": "件",
+      "label": "勇敢者1号市集累计订单",
+      "item": 3
+    },
+    {
+      "value": "2.5",
+      "unit": "亿美元",
+      "label": "Forge Nano贷款",
+      "item": 13
+    }
+  ],
+  "featured": [
+    14,
+    4
+  ],
+  "sections": [
+    {
+      "title": "俄乌 / 欧洲",
+      "items": [
+        {
+          "text": "乌克兰国防部28日表示，乌国防军当夜打击了俄罗斯斯摩棱斯克航空厂，厂区发生爆炸并起火；乌总参谋部称该厂生产Kh-59导弹及Kh-101巡航导弹部件，距乌克兰边境约280公里，受损程度仍在评估。上期简报将此事列为尚待官方确认的开源线索，此次乌方已正式确认实施打击。",
+          "sourceNote": "乌克兰国防部 @DefenceU；RBC-Ukraine",
+          "links": [
+            {
+              "name": "乌克兰国防部 @DefenceU",
+              "url": "https://x.com/DefenceU/status/2137573122157031473"
+            },
+            {
+              "name": "RBC-Ukraine",
+              "url": "https://newsukraine.rbc.ua/news/ukraine-confirms-strike-on-smolensk-plant-1798474078.html"
+            }
+          ],
+          "tierText": "一档事实（乌国防部与总参谋部确认打击；战果细节为乌方口径）",
+          "domain": "missile",
+          "location": {
+            "name": "乌克兰（示意）",
+            "lat": 50.45,
+            "lon": 30.52
+          },
+          "headline": "乌国防部确认乌军打击俄斯摩棱斯克航空厂"
+        },
+        {
+          "text": "乌克兰空军通报，俄军29日夜间向乌克兰发射169架「沙赫德」类攻击无人机，其中129架为喷气动力型，截至当日7时30分的初步数据显示防空部队击落或干扰130架，打击落点涉及23处。战争研究所（ISW）指出，12月1日至29日俄军每轮无人机打击中喷气动力型平均约占65%，而10月1日至29日仅约35%。30日凌晨，基辅再遭弹道导弹袭击，基建受损，基辅市当局称至少3人受伤。",
+          "sourceNote": "The New Voice of Ukraine；ISW；UNN；Kyiv Independent",
+          "links": [
+            {
+              "name": "The New Voice of Ukraine",
+              "url": "https://english.nv.ua/russian-war/drone-attack-on-ukraine-air-defense-downs-or-jams-130-of-169-russian-uavs-50671640.html"
+            },
+            {
+              "name": "ISW",
+              "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-29-2026/"
+            },
+            {
+              "name": "UNN",
+              "url": "https://unn.ua/en/news/russia-launched-a-second-wave-of-missile-strikes-on-ukraine-with-kyiv-and-the-regions-under-attack"
+            },
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-southern-russian-air-base/"
+            }
+          ],
+          "tierText": "一档事实（乌空军通报经乌媒转述；喷气动力占比趋势为ISW分析）",
+          "domain": "missile",
+          "location": {
+            "name": "乌克兰（示意）",
+            "lat": 50.45,
+            "lon": 30.52
+          },
+          "headline": "俄军一夜发射169架无人机，129架为喷气动力型"
+        },
+        {
+          "text": "乌克兰国防部29日称，自2025年8月以来，乌军已在「勇敢者1号」（Brave1）市集订购1,025,626件无人机、地面机器人与电子战系统，其中逾84.6万件已交付，拦截无人机位居畅销品之列。国防部同日表示，将把欧盟「乌克兰支持贷款」项下2027年资金中的10亿欧元用于更快获得武器，优先方向为防空反导、导弹与弹药、无人机及反无人机系统。",
+          "sourceNote": "乌克兰国防部 @DefenceU；乌克兰国防部 @DefenceU",
+          "links": [
+            {
+              "name": "乌克兰国防部 @DefenceU",
+              "url": "https://x.com/DefenceU/status/2137877881212604742"
+            },
+            {
+              "name": "乌克兰国防部 @DefenceU",
+              "url": "https://x.com/DefenceU/status/2138010416756433202"
+            }
+          ],
+          "tierText": "一档事实（乌国防部官方发布）",
+          "domain": "missile",
+          "location": {
+            "name": "乌克兰（示意）",
+            "lat": 50.45,
+            "lon": 30.52
+          },
+          "headline": "乌「勇敢者1号」市集订单破百万件"
+        }
+      ]
+    },
+    {
+      "title": "中国 / 印太 / 台海",
+      "items": [
+        {
+          "text": "美国国防部（战争部）29日发布2026年度《中国军事与安全发展报告》。报告称中国核弹头库存2025年小幅增长但仍在600枚区间，生产速度低于往年，中国若要在2030年前达到1000枚需每年生产100枚以上；报告并称中国「可能」在罗布泊进行了2025年与核武器相关、是否产生当量不确定的试验。报告估计中国现有2000枚中程与中远程弹道导弹，比去年估计多150枚；埃里克森梳理的要点还包括中国已开始建造可能采用核动力的第四艘航母，并在2025年完成首次地球同步轨道卫星间燃料补加。",
+          "sourceNote": "The Japan Times；Andrew S. Erickson",
+          "links": [
+            {
+              "name": "The Japan Times",
+              "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/"
+            },
+            {
+              "name": "Andrew S. Erickson",
+              "url": "https://www.andrewerickson.com/2026/12/department-of-war-just-released-2026-china-military-power-report-full-text-key-points-here/"
+            }
+          ],
+          "tierText": "一档事实（美国国防部年度报告内容，经主流媒体与学者转述）",
+          "domain": "space",
+          "location": null,
+          "headline": "五角大楼2026中国军力报告：核弹头仍在600枚区间"
+        },
+        {
+          "text": "日本统合幕僚监部28日公布，海上自卫队当天上午在宫古岛东北约120公里发现西北进的中国海军「055型」（舷号109）驱逐舰与中国海警船（舷号2303），约一小时后在宫古岛以东约180公里发现同样西北进的「052D型」（舷号133）驱逐舰与「054A型」（舷号530）护卫舰，4艘舰艇随后经冲绳本岛与宫古岛之间海域进入东海。同日上午至下午，1架疑似中国无人机自东海飞来，穿越与那国岛与台湾之间空域进入太平洋，航空自卫队紧急起飞应对。",
+          "sourceNote": "日本统合幕僚监部；日本统合幕僚监部",
+          "links": [
+            {
+              "name": "日本统合幕僚监部",
+              "url": "https://www.mod.go.jp/js/pdf/2026/p20261228_02.pdf"
+            },
+            {
+              "name": "日本统合幕僚监部",
+              "url": "https://www.mod.go.jp/js/pdf/2026/p20261228_03.pdf"
+            }
+          ],
+          "tierText": "一档事实（日本统合幕僚监部官方通报）",
+          "domain": "sea",
+          "location": {
+            "name": "日本（示意）",
+            "lat": 35.68,
+            "lon": 139.69
+          },
+          "headline": "日方通报解放军舰艇过宫古海峡，疑似中国无人机过与那国"
+        },
+        {
+          "text": "台湾国防部通报，截至29日6时（UTC+8）的24小时内，台海周边侦获解放军军机7架次、军舰6艘次，其中5架次共机越过海峡中线进入北部、中部、西南及东部空域；截至30日6时的24小时内，侦获共机5架次、共舰5艘次及公务船1艘，其中4架次共机越过中线进入北部及西南空域。另据《青年日报》，空军30日表示派驻美国莫里斯基地的2架F-16 BLK20战机于美国当地时间29日在例行训练地面滑行时发生碰撞，机身受损、人员均安，肇因由美方调查。",
+          "sourceNote": "台湾国防部 @MoNDefense；台湾国防部 @MoNDefense；台湾《青年日报》；中央社",
+          "links": [
+            {
+              "name": "台湾国防部 @MoNDefense",
+              "url": "https://x.com/MoNDefense/status/2137715227819143481"
+            },
+            {
+              "name": "台湾国防部 @MoNDefense",
+              "url": "https://x.com/MoNDefense/status/2138079335324258318"
+            },
+            {
+              "name": "台湾《青年日报》",
+              "url": "https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=653787"
+            },
+            {
+              "name": "中央社",
+              "url": "https://www.cna.com.tw/news/aipl/202612300021.aspx"
+            }
+          ],
+          "tierText": "一档事实（台国防部官方动态与台空军新闻稿）",
+          "domain": "sea",
+          "location": {
+            "name": "台湾周边（示意）",
+            "lat": 23.7,
+            "lon": 121.0
+          },
+          "headline": "台海29日侦获共机7架次，驻美F-16地面碰撞"
+        },
+        {
+          "text": "《防务新闻》29日报道，孟加拉国已与中国签署协议，购买成都飞机公司的歼-10CE战斗机，成为继巴基斯坦和乌兹别克斯坦之后第三个采购该型机的国家；协议于12月24日签署。达卡未公布采购数量与合同金额，当地媒体援引政府文件称计划采购20架、约23亿美元，含训练、后勤与基础设施。",
+          "sourceNote": "Defense News",
+          "links": [
+            {
+              "name": "Defense News",
+              "url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/"
+            }
+          ],
+          "tierText": "一档事实（引述孟加拉国三军公共关系局声明；数量与金额为当地媒体说法）",
+          "domain": "air",
+          "location": {
+            "name": "巴基斯坦（示意）",
+            "lat": 33.69,
+            "lon": 73.06
+          },
+          "headline": "孟加拉国与中国签署歼-10CE采购协议"
+        },
+        {
+          "text": "韩国国防部29日表示，2027年将正式推进核动力潜艇项目，目标是以韩国技术在韩国建造；国防部称2027年度该项目预算已确定为966亿韩元，2027年将推动制定核动力潜艇特别法并推进韩美核动力潜艇合作。据苏加特「Daily-Ish」汇总援引韩联社报道，韩国防务与外交部门官员29日表示，首尔将寻求加快与美方就单独的核潜艇燃料供应协议进行谈判，拟使用丰度低于20%的铀。",
+          "sourceNote": "韩国国防部 @ROK_MND；Thomas Shugart",
+          "links": [
+            {
+              "name": "韩国国防部 @ROK_MND",
+              "url": "https://x.com/ROK_MND/status/2137770527947391172"
+            },
+            {
+              "name": "Thomas Shugart",
+              "url": "https://thomasshugart.substack.com/p/the-daily-ish-update-8b5"
+            }
+          ],
+          "tierText": "一档事实（韩国国防部官方发布；燃料协议进展为汇总转述）",
+          "domain": "missile",
+          "location": {
+            "name": "韩国（示意）",
+            "lat": 37.57,
+            "lon": 126.98
+          },
+          "headline": "韩国2027年正式推进核动力潜艇项目"
+        }
+      ]
+    },
+    {
+      "title": "中东 / 导弹 / 核",
+      "items": [
+        {
+          "text": "美军中央司令部称，美军28日摧毁一艘疑似企图在霍尔木兹海峡布雷的伊朗无人艇，该艇由伊斯兰革命卫队从伊朗中部沿海地区放出，美军飞机以精确弹药实施打击。英国海上贸易行动办公室（UKMTO）随后发布多份遇袭警告：275-26号记录28日一艘油轮在阿曼库姆扎尔以东9海里处被不明投射物击中舰桥右舷、1名船员受伤；276-26号与278-26号记录28日傍晚霍尔木兹海峡内油轮遇袭，其中278-26号称船上起火后被扑灭；277-26号记录29日伊拉克法奥以南42海里一艘油轮右舷附近有不明投射物爆炸、无损伤；279-26号记录29日一艘油轮在霍尔木兹海峡进峡途中被击中。",
+          "sourceNote": "CENTCOM @CENTCOM；Fox News；UKMTO 275-26；UKMTO 276-26；UKMTO 277-26；UKMTO 278-26；UKMTO 279-26",
+          "links": [
+            {
+              "name": "CENTCOM @CENTCOM",
+              "url": "https://x.com/CENTCOM/status/2137692876062515306"
+            },
+            {
+              "name": "Fox News",
+              "url": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway"
+            },
+            {
+              "name": "UKMTO 275-26",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_275-26.pdf"
+            },
+            {
+              "name": "UKMTO 276-26",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_276_26.pdf"
+            },
+            {
+              "name": "UKMTO 277-26",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261229-ukmto_warning_277-26.pdf"
+            },
+            {
+              "name": "UKMTO 278-26",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_278-26.pdf"
+            },
+            {
+              "name": "UKMTO 279-26",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261229-ukmto_warning_279_26.pdf"
+            }
+          ],
+          "tierText": "一档事实（美军中央司令部官方声明与UKMTO官方警告）",
+          "domain": "sea",
+          "location": {
+            "name": "霍尔木兹海峡（示意）",
+            "lat": 26.57,
+            "lon": 56.25
+          },
+          "headline": "美军摧毁疑似布雷伊朗无人艇，霍尔木兹多艘油轮遇袭"
+        }
+      ]
+    },
+    {
+      "title": "太空 / 无人机 / 国防产业",
+      "items": [
+        {
+          "text": "《防务新闻》28日报道，美国国防创新小组（DIU）为能在2027年4月演示中交付可负担、高速且技术成熟的拦截弹的企业提供最高30万美元奖金，申报截止日为1月22日。DIU要求拦截弹能摧毁时速500至600公里、飞行高度600至3万英尺的第3类喷气动力无人机，并希望合同授予后两个月内达到每月100枚拦截弹的产能；表现最佳的方案可获最多2500枚样弹的原型其他交易协议。",
+          "sourceNote": "Defense News",
+          "links": [
+            {
+              "name": "Defense News",
+              "url": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/"
+            }
+          ],
+          "tierText": "一档事实（引述DIU招标文件）",
+          "domain": "missile",
+          "location": null,
+          "headline": "DIU悬赏30万美元征集喷气动力无人机拦截弹"
+        },
+        {
+          "text": "《战争地带》（TWZ）29日报道，Anduril的YFQ-44A「Fury」协同作战飞机12月12日在佛罗里达州墨西哥海滩附近被拍到左翼挂架上挂载一枚明显不是AIM-120的武器，此前该机型飞行时只被拍到携带AIM-120空空导弹。由于照片分辨率较低，该挂载无法确定型号，TWZ认为其与GBU-39/B小直径炸弹或Anduril的Barracuda 500M低成本巡航导弹有相似之处；Anduril拒绝置评。",
+          "sourceNote": "The War Zone",
+          "links": [
+            {
+              "name": "The War Zone",
+              "url": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing"
+            }
+          ],
+          "tierText": "二档专业解读（专业防务媒体对公开照片的分析，挂载型号未确认）",
+          "domain": "missile",
+          "location": null,
+          "headline": "Anduril「Fury」挂载非AIM-120不明武器"
+        },
+        {
+          "text": "《防务新闻》29日报道，美国国防威胁降低局（DTRA）通过小企业创新研究（SBIR）项目征集搭载X射线扫描仪的无人机，用于在野外、5公里距离外、无需移动可疑装置的情况下扫描物体，以探测核弹及其他大规模杀伤性武器，申报截止日为1月6日。DTRA称，目前没有技术能在不接触地面、不派人员进入污染区的情况下生成具有诊断价值的透射图像。",
+          "sourceNote": "Defense News",
+          "links": [
+            {
+              "name": "Defense News",
+              "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/"
+            }
+          ],
+          "tierText": "一档事实（引述DTRA招标文件）",
+          "domain": "air",
+          "location": null,
+          "headline": "DTRA征集X射线无人机探测核弹"
+        },
+        {
+          "text": "美国国防部（战争部）宣布，战略资本办公室（OSC）与Forge Nano控股公司签署2.5亿美元附条件贷款承诺，用于扩建其锂离子电池产能。国防部称，Forge Nano生产的先进锂离子电芯用于战术通信、无人机、航天平台与自主防务系统；该承诺还需满足财务、法律、技术、尽调等条件方可完成融资交割。",
+          "sourceNote": "U.S. Department of War",
+          "links": [
+            {
+              "name": "U.S. Department of War",
+              "url": "https://www.war.gov/News/Releases/Release/Article/4687280/the-office-of-strategic-capital-signs-250-million-conditional-loan-commitment-w/"
+            }
+          ],
+          "tierText": "一档事实（美国国防部官方新闻稿）",
+          "domain": "space",
+          "location": null,
+          "headline": "战略资本办公室向Forge Nano承诺2.5亿美元贷款"
+        }
+      ]
+    },
+    {
+      "title": "其他",
+      "items": [
+        {
+          "text": "美国国防部28日称，在南部司令部指挥下，美军F-35战机当晚对古巴哈瓦那一处海军造船厂实施精确打击，摧毁美方所称威胁美国的空中与海上攻击无人机。参谋长联席会议主席凯恩称，4架F-35A于美东时间凌晨1时57分投掷小直径炸弹；《战争地带》援引卫星图像称共投掷32枚小直径炸弹，目标为哈瓦那湾对岸卡萨布兰卡区的「格拉玛」军工企业。古巴国家主席迪亚斯-卡内尔称打击「完全没有正当理由」，古巴随后宣布中止与美国的外交关系；特朗普表示不排除再次打击。",
+          "sourceNote": "美国国防部 @DeptofWar；Defense News；The War Zone；The War Zone；USNI News",
+          "links": [
+            {
+              "name": "美国国防部 @DeptofWar",
+              "url": "https://x.com/DeptofWar/status/2137455235761131644"
+            },
+            {
+              "name": "Defense News",
+              "url": "https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/"
+            },
+            {
+              "name": "The War Zone",
+              "url": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it"
+            },
+            {
+              "name": "The War Zone",
+              "url": "https://www.twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba"
+            },
+            {
+              "name": "USNI News",
+              "url": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say"
+            }
+          ],
+          "tierText": "一档事实（美方官方通报与主流防务媒体报道；打击理由为美方口径，古巴予以否认）",
+          "domain": "space",
+          "location": null,
+          "headline": "美军F-35空袭哈瓦那造船厂，古巴中止与美外交关系"
+        }
+      ]
+    }
+  ],
+  "invest": [
+    "喷气动力无人机与拦截弹需求：俄军无人机打击中喷气动力型占比从10月的约35%升至12月的约65%，DIU悬赏征集能拦截时速500至600公里喷气动力无人机的低成本拦截弹，并要求合同后两个月内月产100枚，指向反无人机拦截弹的产能与成本竞争（关注反无人机拦截弹及推进系统供应链）。",
+    "Jet-powered drones and interceptor demand: The jet-powered share of Russian drone strike packages rose from about 35% in October to about 65% in December, and DIU is offering prizes for low-cost interceptors able to stop jet drones flying at 500–600 km/h, seeking 100 interceptors a month within two months of award—pointing to competition on capacity and cost in counter-drone interceptors and their propulsion supply chains.",
+    "协同作战飞机任务扩展：Anduril「Fury」被拍到翼下挂载AIM-120以外的武器，TWZ认为这显示其任务可能从空对空扩展到空对地/对海打击；协同作战飞机（CCA）及其配套弹药、挂架的技术路线值得持续跟踪。",
+    "Collaborative combat aircraft mission expansion: Anduril’s Fury was photographed carrying a store other than an AIM-120, which TWZ says points to missions expanding beyond air-to-air toward air-to-surface strike; the technology path of CCAs and their munitions and racks merits continued tracking.",
+    "无人机采购平台化与电池供应链：乌克兰「勇敢者1号」市集累计订单突破100万件、交付逾84.6万件，显示战时无人机采购正向平台化、按战果积分结算演进；美国战略资本办公室向Forge Nano提供2.5亿美元附条件贷款，反映国防部将无人机、航天用锂电芯视为需本土化的供应链环节。",
+    "Platform-based drone procurement and battery supply chains: Ukraine’s Brave1 Market has passed 1 million cumulative orders with more than 846,000 delivered, showing wartime drone procurement moving toward marketplaces paid with points earned for verified results; the $250 million conditional OSC loan to Forge Nano reflects the Pentagon treating Li-ion cells for drones and space platforms as a supply-chain link to be onshored.",
+    "霍尔木兹航运风险与中国核力量评估：美军击毁疑似布雷的伊朗无人艇，UKMTO连发多份霍尔木兹海峡油轮遇袭警告，航运战争险与油运风险仍需跟踪；五角大楼报告称中国核弹头仍在600枚区间、中程与中远程弹道导弹增至2000枚，并指中国开工建造可能核动力的第四艘航母，与印太造船、导弹防御需求相关。",
+    "Hormuz shipping risk and China’s nuclear assessment: The U.S. destruction of an Iranian sea drone suspected of minelaying and successive UKMTO warnings of tankers struck in the Strait of Hormuz keep war-risk insurance and tanker risk in focus; the Pentagon report’s findings that China’s warhead stockpile remains in the 600s, that its MRBM/IRBM inventory rose to 2,000, and that it has begun a likely nuclear-powered fourth carrier are relevant to Indo-Pacific shipbuilding and missile-defense demand."
+  ]
+}
